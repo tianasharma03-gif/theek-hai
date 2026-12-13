@@ -1,0 +1,4 @@
+[tool.pytest.ini_options]
+testpaths = ["backend/tests", "testbench"]
+pythonpath = ["backend", "."]
+asyncio_mode = "auto"

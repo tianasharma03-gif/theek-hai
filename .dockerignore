@@ -1,0 +1,14 @@
+.env
+.env.*
+*.db
+.venv
+node_modules
+web/node_modules
+web/dist
+testbench
+voice-samples
+.pytest_cache
+__pycache__
+*.pyc
+.git
+*.json.key

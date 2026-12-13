@@ -1,0 +1,1073 @@
+{
+  "plan": {
+    "items": [
+      {
+        "id": "med-telma",
+        "kind": "medicine",
+        "name": "Telma",
+        "strength": "40",
+        "suffix": "",
+        "purpose": "BP",
+        "time": "08:00",
+        "note": "after breakfast"
+      },
+      {
+        "id": "med-glycomet",
+        "kind": "medicine",
+        "name": "Glycomet",
+        "strength": "500",
+        "suffix": "SR",
+        "purpose": "sugar",
+        "time": "21:00",
+        "note": "after dinner"
+      },
+      {
+        "id": "meal-lunch",
+        "kind": "meal",
+        "name": "Lunch",
+        "time": "13:30"
+      },
+      {
+        "id": "act-walk",
+        "kind": "activity",
+        "name": "Evening walk",
+        "time": "18:00"
+      },
+      {
+        "id": "topic-knee",
+        "kind": "topic",
+        "name": "Knee pain",
+        "time": null,
+        "note": "ask about her knee"
+      }
+    ],
+    "questions": []
+  },
+  "calls": [
+    {
+      "id": "call-01",
+      "slot": "21:00",
+      "attempt": 1,
+      "state": "done",
+      "source": "schedule",
+      "started_at": "D-1T21:02:00",
+      "ended_at": "D-1T21:09:00",
+      "doses": [
+        {
+          "item_id": "med-glycomet",
+          "name": "Glycomet 500 SR",
+          "time": "21:00",
+          "live": "taken",
+          "second": "taken",
+          "status": "taken",
+          "quote": "haan, le li"
+        }
+      ],
+      "captions": [
+        {
+          "id": "cap-01-1",
+          "who": "helper",
+          "text": "Namaste Mummy, main Rohan ka helper bol rahi hoon. Raat ki Glycomet ke baare mein bataiye.",
+          "english": "Hello Mummy, this is Rohan's helper calling. Please tell me about your night Glycomet.",
+          "at": "D-1T21:02:10"
+        },
+        {
+          "id": "cap-01-2",
+          "who": "amma",
+          "text": "Haan beta, abhi le li. Khana bhi kha liya tha.",
+          "english": "Yes dear, I just took it. I had eaten dinner too.",
+          "at": "D-1T21:02:45"
+        },
+        {
+          "id": "cap-01-3",
+          "who": "helper",
+          "text": "Bahut achha. Aap aaj kaisi hain?",
+          "english": "Very good. How are you today?",
+          "at": "D-1T21:03:20"
+        },
+        {
+          "id": "cap-01-4",
+          "who": "amma",
+          "text": "Theek hoon. TV ka pack khatam ho gaya hai, Rohan ko bata dena.",
+          "english": "I am fine. My TV pack has run out, please tell Rohan.",
+          "at": "D-1T21:03:55"
+        },
+        {
+          "id": "cap-01-5",
+          "who": "helper",
+          "text": "Zaroor, main Rohan ko bata dungi.",
+          "english": "Sure, I will tell Rohan.",
+          "at": "D-1T21:04:30"
+        },
+        {
+          "id": "cap-01-6",
+          "who": "amma",
+          "text": "Shukriya.",
+          "english": "Thank you.",
+          "at": "D-1T21:05:05"
+        }
+      ],
+      "summary": "She said she took Glycomet 500 SR. She asked Rohan to recharge her TV pack."
+    },
+    {
+      "id": "call-02",
+      "slot": "08:00",
+      "attempt": 1,
+      "state": "done",
+      "source": "schedule",
+      "started_at": "D-1T08:02:00",
+      "ended_at": "D-1T08:09:00",
+      "doses": [
+        {
+          "item_id": "med-telma",
+          "name": "Telma 40",
+          "time": "08:00",
+          "live": "taken",
+          "second": "taken",
+          "status": "taken",
+          "quote": "haan, le li"
+        }
+      ],
+      "captions": [
+        {
+          "id": "cap-02-1",
+          "who": "helper",
+          "text": "Namaste Mummy, Rohan ke taraf se call hai. Subah ki Telma ke baare mein bataiye.",
+          "english": "Good morning Mummy, this is a call for Rohan. Please tell me about your morning Telma.",
+          "at": "D-1T08:02:10"
+        },
+        {
+          "id": "cap-02-2",
+          "who": "amma",
+          "text": "Haan, haan. Abhi chai ke saath le li.",
+          "english": "Yes, yes. I took it just now with my tea.",
+          "at": "D-1T08:02:45"
+        },
+        {
+          "id": "cap-02-3",
+          "who": "helper",
+          "text": "Achha. Telma 40 li na?",
+          "english": "Good. You took Telma 40, right?",
+          "at": "D-1T08:03:20"
+        },
+        {
+          "id": "cap-02-4",
+          "who": "amma",
+          "text": "Haan. Aur sunno, Telma ki strip mein sirf char goliyan bachi hain. Rohan ko bata dena.",
+          "english": "Yes. Also, there are only four Telma tablets left in the strip. Please tell Rohan.",
+          "at": "D-1T08:03:55"
+        },
+        {
+          "id": "cap-02-5",
+          "who": "helper",
+          "text": "Zaroor Mummy, main bata dungi.",
+          "english": "Sure Mummy, I will tell him.",
+          "at": "D-1T08:04:30"
+        },
+        {
+          "id": "cap-02-6",
+          "who": "amma",
+          "text": "Shukriya beta.",
+          "english": "Thank you, dear.",
+          "at": "D-1T08:05:05"
+        }
+      ],
+      "summary": "She said she took Telma 40. She told Rohan the Telma strip has four tablets left."
+    },
+    {
+      "id": "call-03",
+      "slot": "21:00",
+      "attempt": 1,
+      "state": "done",
+      "source": "schedule",
+      "started_at": "D-2T21:02:00",
+      "ended_at": "D-2T21:09:00",
+      "doses": [
+        {
+          "item_id": "med-glycomet",
+          "name": "Glycomet 500 SR",
+          "time": "21:00",
+          "live": "taken",
+          "second": "taken",
+          "status": "taken",
+          "quote": "haan, le li"
+        }
+      ],
+      "captions": [
+        {
+          "id": "cap-03-1",
+          "who": "helper",
+          "text": "Namaste Mummy, raat ki Glycomet ke baare mein poochna tha.",
+          "english": "Hello Mummy, I wanted to ask about your night Glycomet.",
+          "at": "D-2T21:02:10"
+        },
+        {
+          "id": "cap-03-2",
+          "who": "amma",
+          "text": "Haan, abhi li. Aaj khane mein ek roti kam khayi.",
+          "english": "Yes, I took it now. I ate one roti less at dinner today.",
+          "at": "D-2T21:02:45"
+        },
+        {
+          "id": "cap-03-3",
+          "who": "helper",
+          "text": "Achha, theek hai. Rohan ko bata dungi.",
+          "english": "Okay, I will let Rohan know.",
+          "at": "D-2T21:03:20"
+        },
+        {
+          "id": "cap-03-4",
+          "who": "amma",
+          "text": "Theek hai beta. Kal baat karenge.",
+          "english": "Alright dear. We will talk tomorrow.",
+          "at": "D-2T21:03:55"
+        },
+        {
+          "id": "cap-03-5",
+          "who": "helper",
+          "text": "Shubh ratri, Mummy.",
+          "english": "Good night, Mummy.",
+          "at": "D-2T21:04:30"
+        }
+      ],
+      "summary": "She said she took Glycomet 500 SR. She ate one roti less at dinner."
+    },
+    {
+      "id": "call-04",
+      "slot": "08:00",
+      "attempt": 1,
+      "state": "done",
+      "source": "schedule",
+      "started_at": "D-2T08:02:00",
+      "ended_at": "D-2T08:09:00",
+      "doses": [
+        {
+          "item_id": "med-telma",
+          "name": "Telma 40",
+          "time": "08:00",
+          "live": "taken",
+          "second": "taken",
+          "status": "taken",
+          "quote": "haan, le li"
+        }
+      ],
+      "captions": [
+        {
+          "id": "cap-04-1",
+          "who": "helper",
+          "text": "Namaste Mummy, subah ki Telma ke baare mein bataiye.",
+          "english": "Good morning Mummy, please tell me about your morning Telma.",
+          "at": "D-2T08:02:10"
+        },
+        {
+          "id": "cap-04-2",
+          "who": "amma",
+          "text": "Haan, le li. Behen ka phone aaya tha subah.",
+          "english": "Yes, I took it. My sister called this morning.",
+          "at": "D-2T08:02:45"
+        },
+        {
+          "id": "cap-04-3",
+          "who": "helper",
+          "text": "Waah, achha laga sunkar. Kya baat hui?",
+          "english": "Wonderful, I am glad to hear. What did you talk about?",
+          "at": "D-2T08:03:20"
+        },
+        {
+          "id": "cap-04-4",
+          "who": "amma",
+          "text": "Bahut der tak baatein hui. Purani yaadein taaza ho gayi.",
+          "english": "We talked for a long time. Old memories came alive again.",
+          "at": "D-2T08:03:55"
+        },
+        {
+          "id": "cap-04-5",
+          "who": "helper",
+          "text": "Telma ke baare mein ek baat pakki kar lein. Aapne le li na?",
+          "english": "Let me confirm about Telma. You took it, right?",
+          "at": "D-2T08:04:30"
+        },
+        {
+          "id": "cap-04-6",
+          "who": "amma",
+          "text": "Haan, haan.",
+          "english": "Yes, yes.",
+          "at": "D-2T08:05:05"
+        }
+      ],
+      "summary": "She said she took Telma 40. She enjoyed talking to her sister."
+    },
+    {
+      "id": "call-05",
+      "slot": "21:00",
+      "attempt": 1,
+      "state": "done",
+      "source": "schedule",
+      "started_at": "D-3T21:02:00",
+      "ended_at": "D-3T21:09:00",
+      "doses": [
+        {
+          "item_id": "med-glycomet",
+          "name": "Glycomet 500 SR",
+          "time": "21:00",
+          "live": "taken",
+          "second": "unsure",
+          "status": "unsure",
+          "quote": "haan, le li"
+        }
+      ],
+      "captions": [
+        {
+          "id": "cap-05-1",
+          "who": "helper",
+          "text": "Namaste Mummy, raat ki Glycomet ke baare mein poochna hai.",
+          "english": "Hello Mummy, I need to ask about your night Glycomet.",
+          "at": "D-3T21:02:10"
+        },
+        {
+          "id": "cap-05-2",
+          "who": "amma",
+          "text": "Haan, abhi li. Aaj khane mein ek roti kam khayi.",
+          "english": "Yes, I took it. I ate one roti less at dinner today.",
+          "at": "D-3T21:02:45"
+        },
+        {
+          "id": "cap-05-3",
+          "who": "helper",
+          "text": "Mummy, awaaz thodi saaf nahi aayi. Phir se bata dijiye.",
+          "english": "Mummy, the sound was not very clear. Please say it again.",
+          "at": "D-3T21:03:20"
+        },
+        {
+          "id": "cap-05-4",
+          "who": "amma",
+          "text": "Haan, Glycomet li hai. Aur ek baat, chashma theek ho gaya hai?",
+          "english": "Yes, I took the Glycomet. Also, has my spectacles been repaired?",
+          "at": "D-3T21:03:55"
+        },
+        {
+          "id": "cap-05-5",
+          "who": "helper",
+          "text": "Mummy, aapka chashma theek ho gaya hai. Rohan ne bata diya hai.",
+          "english": "Mummy, your spectacles are repaired. Rohan has been told.",
+          "at": "D-3T21:04:30"
+        },
+        {
+          "id": "cap-05-6",
+          "who": "amma",
+          "text": "Achha? Bahut shukriya. Kal le aaungi.",
+          "english": "Oh? Thank you so much. I will collect them tomorrow.",
+          "at": "D-3T21:05:05"
+        },
+        {
+          "id": "cap-05-7",
+          "who": "helper",
+          "text": "Shubh ratri, Mummy.",
+          "english": "Good night, Mummy.",
+          "at": "D-3T21:05:40"
+        }
+      ],
+      "summary": "She said she took Glycomet 500 SR, but the check was not sure. She was glad the spectacles are ready."
+    },
+    {
+      "id": "call-06",
+      "slot": "08:00",
+      "attempt": 1,
+      "state": "done",
+      "source": "schedule",
+      "started_at": "D-3T08:02:00",
+      "ended_at": "D-3T08:09:00",
+      "doses": [
+        {
+          "item_id": "med-telma",
+          "name": "Telma 40",
+          "time": "08:00",
+          "live": "taken",
+          "second": "taken",
+          "status": "taken",
+          "quote": "haan, le li"
+        }
+      ],
+      "captions": [
+        {
+          "id": "cap-06-1",
+          "who": "helper",
+          "text": "Namaste Mummy, subah ki Telma ke baare mein bataiye.",
+          "english": "Good morning Mummy, please tell me about your morning Telma.",
+          "at": "D-3T08:02:10"
+        },
+        {
+          "id": "cap-06-2",
+          "who": "amma",
+          "text": "Haan, le li. Mangalwar ko mandir jaana hai.",
+          "english": "Yes, I took it. I have to go to the temple on Tuesday.",
+          "at": "D-3T08:02:45"
+        },
+        {
+          "id": "cap-06-3",
+          "who": "helper",
+          "text": "Achha, Mangalwar ko mandir. Rohan ko bata dungi.",
+          "english": "Okay, the temple on Tuesday. I will tell Rohan.",
+          "at": "D-3T08:03:20"
+        },
+        {
+          "id": "cap-06-4",
+          "who": "amma",
+          "text": "Haan, woh hi chahiye. Gaadi ka intezaam karna.",
+          "english": "Yes, that is what I need. Please arrange a car.",
+          "at": "D-3T08:03:55"
+        },
+        {
+          "id": "cap-06-5",
+          "who": "helper",
+          "text": "Theek hai Mummy, aapka din shubh rahe.",
+          "english": "Alright Mummy, have a good day.",
+          "at": "D-3T08:04:30"
+        },
+        {
+          "id": "cap-06-6",
+          "who": "amma",
+          "text": "Dhanyavaad.",
+          "english": "Thank you.",
+          "at": "D-3T08:05:05"
+        }
+      ],
+      "summary": "She said she took Telma 40. She plans to go to the temple on Tuesday."
+    },
+    {
+      "id": "call-07",
+      "slot": "21:00",
+      "attempt": 1,
+      "state": "done",
+      "source": "schedule",
+      "started_at": "D-4T21:02:00",
+      "ended_at": "D-4T21:09:00",
+      "doses": [
+        {
+          "item_id": "med-glycomet",
+          "name": "Glycomet 500 SR",
+          "time": "21:00",
+          "live": "taken",
+          "second": "taken",
+          "status": "taken",
+          "quote": "haan, le li"
+        }
+      ],
+      "captions": [
+        {
+          "id": "cap-07-1",
+          "who": "helper",
+          "text": "Namaste Mummy, raat ki Glycomet ke baare mein bataiye.",
+          "english": "Hello Mummy, please tell me about your night Glycomet.",
+          "at": "D-4T21:02:10"
+        },
+        {
+          "id": "cap-07-2",
+          "who": "amma",
+          "text": "Haan, le li. Aur mera chashma toot gaya hai, theek karwa do na.",
+          "english": "Yes, I took it. Also my spectacles are broken, please get them fixed.",
+          "at": "D-4T21:02:45"
+        },
+        {
+          "id": "cap-07-3",
+          "who": "helper",
+          "text": "Theek hai Mummy, Rohan ko bata dungi ki chashma theek karwana hai.",
+          "english": "Okay Mummy, I will tell Rohan the spectacles need repair.",
+          "at": "D-4T21:03:20"
+        },
+        {
+          "id": "cap-07-4",
+          "who": "amma",
+          "text": "Haan, bahut zaroori hai. Padhna mushkil ho raha hai. Aur aaj ek roti kam khayi.",
+          "english": "Yes, it is very important. Reading is getting hard. I also ate one roti less today.",
+          "at": "D-4T21:03:55"
+        },
+        {
+          "id": "cap-07-5",
+          "who": "helper",
+          "text": "Samajh gayi Mummy. Shubh ratri.",
+          "english": "Understood Mummy. Good night.",
+          "at": "D-4T21:04:30"
+        },
+        {
+          "id": "cap-07-6",
+          "who": "amma",
+          "text": "Shubh ratri.",
+          "english": "Good night.",
+          "at": "D-4T21:05:05"
+        }
+      ],
+      "summary": "She said she took Glycomet 500 SR. She asked Rohan to get her spectacles repaired."
+    },
+    {
+      "id": "call-08",
+      "slot": "08:00",
+      "attempt": 1,
+      "state": "done",
+      "source": "schedule",
+      "started_at": "D-4T08:02:00",
+      "ended_at": "D-4T08:09:00",
+      "doses": [
+        {
+          "item_id": "med-telma",
+          "name": "Telma 40",
+          "time": "08:00",
+          "live": "later",
+          "second": "later",
+          "status": "later",
+          "quote": "abhi nahi, thodi der mein"
+        }
+      ],
+      "captions": [
+        {
+          "id": "cap-08-1",
+          "who": "helper",
+          "text": "Namaste Mummy, subah ki Telma ke baare mein poochna hai.",
+          "english": "Hello Mummy, I want to ask about your morning Telma.",
+          "at": "D-4T08:02:10"
+        },
+        {
+          "id": "cap-08-2",
+          "who": "amma",
+          "text": "Abhi nahi, thodi der mein. Kapde dho rahi hoon.",
+          "english": "Not right now, a little later. I am washing clothes.",
+          "at": "D-4T08:02:45"
+        },
+        {
+          "id": "cap-08-3",
+          "who": "helper",
+          "text": "Theek hai. Baad mein bata dijiye ki le li ya nahi.",
+          "english": "Okay. Please let me know later whether you took it.",
+          "at": "D-4T08:03:20"
+        },
+        {
+          "id": "cap-08-4",
+          "who": "amma",
+          "text": "Haan, baad mein dekhungi.",
+          "english": "Yes, I will look later.",
+          "at": "D-4T08:03:55"
+        },
+        {
+          "id": "cap-08-5",
+          "who": "helper",
+          "text": "Achha Mummy. Aapka din accha rahe.",
+          "english": "Alright Mummy. Have a good day.",
+          "at": "D-4T08:04:30"
+        },
+        {
+          "id": "cap-08-6",
+          "who": "amma",
+          "text": "Theek hai, bye.",
+          "english": "Alright, bye.",
+          "at": "D-4T08:05:05"
+        }
+      ],
+      "summary": "She said she would take Telma 40 a little later. She was busy washing clothes."
+    },
+    {
+      "id": "call-09",
+      "slot": "21:00",
+      "attempt": 1,
+      "state": "done",
+      "source": "schedule",
+      "started_at": "D-5T21:02:00",
+      "ended_at": "D-5T21:09:00",
+      "doses": [
+        {
+          "item_id": "med-glycomet",
+          "name": "Glycomet 500 SR",
+          "time": "21:00",
+          "live": "taken",
+          "second": "taken",
+          "status": "taken",
+          "quote": "haan, le li"
+        }
+      ],
+      "captions": [
+        {
+          "id": "cap-09-1",
+          "who": "helper",
+          "text": "Namaste Mummy, raat ki Glycomet ke baare mein bataiye.",
+          "english": "Hello Mummy, please tell me about your night Glycomet.",
+          "at": "D-5T21:02:10"
+        },
+        {
+          "id": "cap-09-2",
+          "who": "amma",
+          "text": "Haan, le li. Aur sunno, mere gende ke phool khile hain!",
+          "english": "Yes, I took it. And listen, my marigold flowers have bloomed!",
+          "at": "D-5T21:02:45"
+        },
+        {
+          "id": "cap-09-3",
+          "who": "helper",
+          "text": "Waah Mummy, bahut achha. Kitne phool hain?",
+          "english": "Wow Mummy, that is lovely. How many flowers are there?",
+          "at": "D-5T21:03:20"
+        },
+        {
+          "id": "cap-09-4",
+          "who": "amma",
+          "text": "Bahut saare, poora gamla peela ho gaya hai.",
+          "english": "Lots of them, the whole pot has turned yellow.",
+          "at": "D-5T21:03:55"
+        },
+        {
+          "id": "cap-09-5",
+          "who": "helper",
+          "text": "Rohan ko zaroor batati hoon. Shubh ratri, Mummy.",
+          "english": "I will definitely tell Rohan. Good night, Mummy.",
+          "at": "D-5T21:04:30"
+        },
+        {
+          "id": "cap-09-6",
+          "who": "amma",
+          "text": "Shubh ratri.",
+          "english": "Good night.",
+          "at": "D-5T21:05:05"
+        }
+      ],
+      "summary": "She said she took Glycomet 500 SR. Her marigold plant has flowered."
+    },
+    {
+      "id": "call-10",
+      "slot": "08:00",
+      "attempt": 1,
+      "state": "done",
+      "source": "schedule",
+      "started_at": "D-5T08:02:00",
+      "ended_at": "D-5T08:09:00",
+      "doses": [
+        {
+          "item_id": "med-telma",
+          "name": "Telma 40",
+          "time": "08:00",
+          "live": "taken",
+          "second": "taken",
+          "status": "taken",
+          "quote": "haan, le li"
+        }
+      ],
+      "captions": [
+        {
+          "id": "cap-10-1",
+          "who": "helper",
+          "text": "Namaste Mummy, subah ki Telma ke baare mein bataiye.",
+          "english": "Good morning Mummy, please tell me about your morning Telma.",
+          "at": "D-5T08:02:10"
+        },
+        {
+          "id": "cap-10-2",
+          "who": "amma",
+          "text": "Haan, le li. Ghutne mein subah se dard hai.",
+          "english": "Yes, I took it. My knee has been aching since morning.",
+          "at": "D-5T08:02:45"
+        },
+        {
+          "id": "cap-10-3",
+          "who": "helper",
+          "text": "Achha, ghutne ka dard. Kya ye aaj zyada hai?",
+          "english": "Okay, knee pain. Is it worse today?",
+          "at": "D-5T08:03:20"
+        },
+        {
+          "id": "cap-10-4",
+          "who": "amma",
+          "text": "Haan, thoda zyada hai, seedhi chadhne mein.",
+          "english": "Yes, a bit worse, when climbing stairs.",
+          "at": "D-5T08:03:55"
+        },
+        {
+          "id": "cap-10-5",
+          "who": "helper",
+          "text": "Main ye Rohan ko bata dungi, woh aapse baat karega.",
+          "english": "I will tell Rohan, and he will talk to you.",
+          "at": "D-5T08:04:30"
+        },
+        {
+          "id": "cap-10-6",
+          "who": "amma",
+          "text": "Theek hai beta.",
+          "english": "Alright, dear.",
+          "at": "D-5T08:05:05"
+        }
+      ],
+      "summary": "She said she took Telma 40. Her knee has been aching since morning."
+    },
+    {
+      "id": "call-11",
+      "slot": "21:00",
+      "attempt": 1,
+      "state": "done",
+      "source": "schedule",
+      "started_at": "D-6T21:02:00",
+      "ended_at": "D-6T21:09:00",
+      "doses": [
+        {
+          "item_id": "med-glycomet",
+          "name": "Glycomet 500 SR",
+          "time": "21:00",
+          "live": "taken",
+          "second": "taken",
+          "status": "taken",
+          "quote": "haan, le li"
+        }
+      ],
+      "captions": [
+        {
+          "id": "cap-11-1",
+          "who": "helper",
+          "text": "Namaste Mummy, raat ki Glycomet ke baare mein bataiye.",
+          "english": "Hello Mummy, please tell me about your night Glycomet.",
+          "at": "D-6T21:02:10"
+        },
+        {
+          "id": "cap-11-2",
+          "who": "amma",
+          "text": "Haan beta, le li. Aaj din bahut shaant tha.",
+          "english": "Yes dear, I took it. Today was very quiet.",
+          "at": "D-6T21:02:45"
+        },
+        {
+          "id": "cap-11-3",
+          "who": "helper",
+          "text": "Achha, theek hai. Kuch khaas hua?",
+          "english": "Okay. Did anything special happen?",
+          "at": "D-6T21:03:20"
+        },
+        {
+          "id": "cap-11-4",
+          "who": "amma",
+          "text": "Nahi, bas padosi aayi thi chai peene.",
+          "english": "No, just a neighbour came over for tea.",
+          "at": "D-6T21:03:55"
+        },
+        {
+          "id": "cap-11-5",
+          "who": "helper",
+          "text": "Achha laga sunkar. Shubh ratri, Mummy.",
+          "english": "Good to hear. Good night, Mummy.",
+          "at": "D-6T21:04:30"
+        },
+        {
+          "id": "cap-11-6",
+          "who": "amma",
+          "text": "Shubh ratri.",
+          "english": "Good night.",
+          "at": "D-6T21:05:05"
+        }
+      ],
+      "summary": "She said she took Glycomet 500 SR. She said the day was quiet."
+    },
+    {
+      "id": "call-12",
+      "slot": "08:00",
+      "attempt": 1,
+      "state": "done",
+      "source": "schedule",
+      "started_at": "D-6T08:02:00",
+      "ended_at": "D-6T08:09:00",
+      "doses": [
+        {
+          "item_id": "med-telma",
+          "name": "Telma 40",
+          "time": "08:00",
+          "live": "missed",
+          "second": "missed",
+          "status": "missed",
+          "quote": "abhi nahi li"
+        }
+      ],
+      "captions": [
+        {
+          "id": "cap-12-1",
+          "who": "helper",
+          "text": "Namaste Mummy, subah ki Telma ke baare mein bataiye.",
+          "english": "Good morning Mummy, please tell me about your morning Telma.",
+          "at": "D-6T08:02:10"
+        },
+        {
+          "id": "cap-12-2",
+          "who": "amma",
+          "text": "Abhi nahi li, neend aa rahi hai. Thodi der aaram karungi.",
+          "english": "I have not taken it yet, I am sleepy. I will rest for a while.",
+          "at": "D-6T08:02:45"
+        },
+        {
+          "id": "cap-12-3",
+          "who": "helper",
+          "text": "Theek hai Mummy. Aaram kijiye. Shaam ko phir baat karenge.",
+          "english": "Alright Mummy. Please rest. We will talk again in the evening.",
+          "at": "D-6T08:03:20"
+        },
+        {
+          "id": "cap-12-4",
+          "who": "amma",
+          "text": "Haan, theek hai.",
+          "english": "Yes, alright.",
+          "at": "D-6T08:03:55"
+        },
+        {
+          "id": "cap-12-5",
+          "who": "helper",
+          "text": "Dhyan rakhiye, Mummy.",
+          "english": "Take care, Mummy.",
+          "at": "D-6T08:04:30"
+        }
+      ],
+      "summary": "She did not take Telma 40 on this call. She said she felt sleepy and would rest."
+    },
+    {
+      "id": "call-13",
+      "slot": "21:00",
+      "attempt": 1,
+      "state": "done",
+      "source": "schedule",
+      "started_at": "D-7T21:02:00",
+      "ended_at": "D-7T21:09:00",
+      "doses": [
+        {
+          "item_id": "med-glycomet",
+          "name": "Glycomet 500 SR",
+          "time": "21:00",
+          "live": "taken",
+          "second": "taken",
+          "status": "taken",
+          "quote": "haan, le li"
+        }
+      ],
+      "captions": [
+        {
+          "id": "cap-13-1",
+          "who": "helper",
+          "text": "Namaste Mummy, raat ki Glycomet ke baare mein bataiye.",
+          "english": "Hello Mummy, please tell me about your night Glycomet.",
+          "at": "D-7T21:02:10"
+        },
+        {
+          "id": "cap-13-2",
+          "who": "amma",
+          "text": "Haan, le li. Aaj dal chawal banaya hai.",
+          "english": "Yes, I took it. I made dal and rice today.",
+          "at": "D-7T21:02:45"
+        },
+        {
+          "id": "cap-13-3",
+          "who": "helper",
+          "text": "Waah, achha laga. Dinner ho gaya?",
+          "english": "Lovely. Did you have dinner?",
+          "at": "D-7T21:03:20"
+        },
+        {
+          "id": "cap-13-4",
+          "who": "amma",
+          "text": "Haan, ho gaya. Ab TV dekhungi.",
+          "english": "Yes, done. Now I will watch TV.",
+          "at": "D-7T21:03:55"
+        },
+        {
+          "id": "cap-13-5",
+          "who": "helper",
+          "text": "Achha Mummy, shubh ratri.",
+          "english": "Alright Mummy, good night.",
+          "at": "D-7T21:04:30"
+        },
+        {
+          "id": "cap-13-6",
+          "who": "amma",
+          "text": "Shubh ratri beta.",
+          "english": "Good night, dear.",
+          "at": "D-7T21:05:05"
+        }
+      ],
+      "summary": "She said she took Glycomet 500 SR. She made dal and rice for dinner."
+    },
+    {
+      "id": "call-14",
+      "slot": "08:00",
+      "attempt": 1,
+      "state": "done",
+      "source": "schedule",
+      "started_at": "D-7T08:02:00",
+      "ended_at": "D-7T08:09:00",
+      "doses": [
+        {
+          "item_id": "med-telma",
+          "name": "Telma 40",
+          "time": "08:00",
+          "live": "taken",
+          "second": "taken",
+          "status": "taken",
+          "quote": "haan, le li"
+        }
+      ],
+      "captions": [
+        {
+          "id": "cap-14-1",
+          "who": "helper",
+          "text": "Namaste Mummy, subah ki Telma ke baare mein bataiye.",
+          "english": "Good morning Mummy, please tell me about your morning Telma.",
+          "at": "D-7T08:02:10"
+        },
+        {
+          "id": "cap-14-2",
+          "who": "amma",
+          "text": "Haan, le li. Aaj mausam bahut thanda hai.",
+          "english": "Yes, I took it. The weather is very cold today.",
+          "at": "D-7T08:02:45"
+        },
+        {
+          "id": "cap-14-3",
+          "who": "helper",
+          "text": "Achha, garam chai pi lijiye. Aapka din kaisa rahega?",
+          "english": "Okay, have some hot tea. How does your day look?",
+          "at": "D-7T08:03:20"
+        },
+        {
+          "id": "cap-14-4",
+          "who": "amma",
+          "text": "Bazaar jaungi, sabzi lene.",
+          "english": "I will go to the market to buy vegetables.",
+          "at": "D-7T08:03:55"
+        },
+        {
+          "id": "cap-14-5",
+          "who": "helper",
+          "text": "Achha Mummy, dhyan se jaiyega.",
+          "english": "Alright Mummy, go carefully.",
+          "at": "D-7T08:04:30"
+        },
+        {
+          "id": "cap-14-6",
+          "who": "amma",
+          "text": "Haan, theek hai.",
+          "english": "Yes, alright.",
+          "at": "D-7T08:05:05"
+        }
+      ],
+      "summary": "She said she took Telma 40. She is going to the market for vegetables."
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-01",
+      "call_id": "call-01",
+      "kind": "request",
+      "text": "Mummy asked Rohan to recharge her TV pack.",
+      "quote": "TV ka pack khatam ho gaya hai",
+      "private": false,
+      "level": "info",
+      "status": "open",
+      "told_parent": false,
+      "at": "D-1T21:04:00"
+    },
+    {
+      "id": "note-02",
+      "call_id": "call-02",
+      "kind": "low_medicine",
+      "text": "Telma 40 strip has 4 tablets left.",
+      "quote": "",
+      "private": false,
+      "level": "watch",
+      "status": "open",
+      "told_parent": false,
+      "at": "D-1T08:20:00"
+    },
+    {
+      "id": "note-03",
+      "call_id": "call-03",
+      "kind": "food",
+      "text": "Ate one roti less at dinner on three days this week.",
+      "quote": "aaj khane mein ek roti kam khayi",
+      "private": false,
+      "level": "watch",
+      "status": "open",
+      "told_parent": false,
+      "at": "D-2T21:05:00"
+    },
+    {
+      "id": "note-04",
+      "call_id": "call-04",
+      "kind": "happy",
+      "text": "Her sister called and they talked for a long time.",
+      "quote": "Behen ka phone aaya tha subah",
+      "private": false,
+      "level": "info",
+      "status": "open",
+      "told_parent": false,
+      "at": "D-2T08:05:00"
+    },
+    {
+      "id": "note-05",
+      "call_id": "call-05",
+      "kind": "food",
+      "text": "Ate one roti less at dinner.",
+      "quote": "aaj khane mein ek roti kam khayi",
+      "private": false,
+      "level": "info",
+      "status": "open",
+      "told_parent": false,
+      "at": "D-3T21:05:00"
+    },
+    {
+      "id": "note-06",
+      "call_id": "call-06",
+      "kind": "plan",
+      "text": "Mummy plans to go to the temple on Tuesday.",
+      "quote": "Mangalwar ko mandir jaana hai",
+      "private": false,
+      "level": "info",
+      "status": "open",
+      "told_parent": false,
+      "at": "D-3T08:12:00"
+    },
+    {
+      "id": "note-07",
+      "call_id": "call-07",
+      "kind": "food",
+      "text": "Ate one roti less at dinner.",
+      "quote": "ek roti kam khayi",
+      "private": false,
+      "level": "info",
+      "status": "open",
+      "told_parent": false,
+      "at": "D-4T21:05:00"
+    },
+    {
+      "id": "note-08",
+      "call_id": "call-07",
+      "kind": "request",
+      "text": "Mummy asked Rohan to get her spectacles repaired. It is done.",
+      "quote": "mera chashma toot gaya hai, theek karwa do na",
+      "private": false,
+      "level": "info",
+      "status": "done",
+      "told_parent": true,
+      "at": "D-4T21:03:00"
+    },
+    {
+      "id": "note-09",
+      "call_id": "call-09",
+      "kind": "happy",
+      "text": "Her marigold plant has flowered.",
+      "quote": "mere gende ke phool khile hain",
+      "private": false,
+      "level": "info",
+      "status": "open",
+      "told_parent": false,
+      "at": "D-5T21:03:00"
+    },
+    {
+      "id": "note-10",
+      "call_id": "call-10",
+      "kind": "health",
+      "text": "Her knee has been aching since morning.",
+      "quote": "Ghutne mein subah se dard hai",
+      "private": false,
+      "level": "info",
+      "status": "open",
+      "told_parent": false,
+      "at": "D-5T08:05:00"
+    }
+  ]
+}

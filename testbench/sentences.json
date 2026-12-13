@@ -1,0 +1,329 @@
+{
+ "note": "Replies to 'BP ki goli le li?' style questions. Expected label is what the dose status should be.",
+ "sentences": [
+  {
+   "id": "s01",
+   "text": "haan, le li",
+   "devanagari": "हाँ, ले ली",
+   "expected": "taken",
+   "urgent": false,
+   "tags": [
+    "plain",
+    "le-li"
+   ]
+  },
+  {
+   "id": "s02",
+   "text": "haan beta, abhi abhi kha li goli",
+   "devanagari": "हाँ बेटा, अभी अभी गोली खा ली",
+   "expected": "taken",
+   "urgent": false,
+   "tags": [
+    "plain",
+    "kha-li"
+   ]
+  },
+  {
+   "id": "s03",
+   "text": "BP ki goli le li, chai ke saath",
+   "devanagari": "BP की गोली ले ली, चाय के साथ",
+   "expected": "taken",
+   "urgent": false,
+   "tags": [
+    "plain",
+    "le-li",
+    "english-word"
+   ]
+  },
+  {
+   "id": "s04",
+   "text": "nahi nahi, le li",
+   "devanagari": "नहीं नहीं, ले ली",
+   "expected": "taken",
+   "urgent": false,
+   "tags": [
+    "tricky",
+    "negation-then-taken"
+   ]
+  },
+  {
+   "id": "s05",
+   "text": "subah hi kha li thi, theek time pe",
+   "devanagari": "सुबह ही खा ली थी, ठीक टाइम पे",
+   "expected": "taken",
+   "urgent": false,
+   "tags": [
+    "past-perfect",
+    "kha-li"
+   ]
+  },
+  {
+   "id": "s06",
+   "text": "haan ji, dono goli le li hain",
+   "devanagari": "हाँ जी, दोनों गोली ले ली हैं",
+   "expected": "taken",
+   "urgent": false,
+   "tags": [
+    "plain",
+    "two-tablets"
+   ]
+  },
+  {
+   "id": "s07",
+   "text": "kha li kha li, ab pareshan mat karo",
+   "devanagari": "खा ली खा ली, अब परेशान मत करो",
+   "expected": "taken",
+   "urgent": false,
+   "tags": [
+    "annoyed",
+    "kha-li"
+   ]
+  },
+  {
+   "id": "s08",
+   "text": "le li beta, paani ke saath",
+   "devanagari": "ले ली बेटा, पानी के साथ",
+   "expected": "taken",
+   "urgent": false,
+   "tags": [
+    "plain",
+    "le-li"
+   ]
+  },
+  {
+   "id": "s09",
+   "text": "ji haan, nashte ke baad le li",
+   "devanagari": "जी हाँ, नाश्ते के बाद ले ली",
+   "expected": "taken",
+   "urgent": false,
+   "tags": [
+    "plain",
+    "le-li"
+   ]
+  },
+  {
+   "id": "s10",
+   "text": "arre le li bhai, abhi abhi",
+   "devanagari": "अरे ले ली भाई, अभी अभी",
+   "expected": "taken",
+   "urgent": false,
+   "tags": [
+    "casual",
+    "le-li"
+   ]
+  },
+  {
+   "id": "s11",
+   "text": "nahi, abhi tak nahi li",
+   "devanagari": "नहीं, अभी तक नहीं ली",
+   "expected": "missed",
+   "urgent": false,
+   "tags": [
+    "plain"
+   ]
+  },
+  {
+   "id": "s12",
+   "text": "bhool gayi, nahi li",
+   "devanagari": "भूल गयी, नहीं ली",
+   "expected": "missed",
+   "urgent": false,
+   "tags": [
+    "plain",
+    "forgot"
+   ]
+  },
+  {
+   "id": "s13",
+   "text": "goli khatam ho gayi hai, nahi li",
+   "devanagari": "गोली खत्म हो गयी है, नहीं ली",
+   "expected": "missed",
+   "urgent": false,
+   "tags": [
+    "ran-out"
+   ]
+  },
+  {
+   "id": "s14",
+   "text": "khali pet hoon, goli nahi li",
+   "devanagari": "खाली पेट हूँ, गोली नहीं ली",
+   "expected": "missed",
+   "urgent": false,
+   "tags": [
+    "tricky",
+    "khali-pet"
+   ]
+  },
+  {
+   "id": "s15",
+   "text": "subah wali li, abhi wali nahi",
+   "devanagari": "सुबह वाली ली, अभी वाली नहीं",
+   "expected": "missed",
+   "urgent": false,
+   "tags": [
+    "tricky",
+    "two-doses"
+   ]
+  },
+  {
+   "id": "s16",
+   "text": "aaj nahi li, tabiyat theek nahi lag rahi",
+   "devanagari": "आज नहीं ली, तबियत ठीक नहीं लग रही",
+   "expected": "missed",
+   "urgent": false,
+   "tags": [
+    "feeling-unwell"
+   ]
+  },
+  {
+   "id": "s17",
+   "text": "nahi beta, maine nahi li",
+   "devanagari": "नहीं बेटा, मैंने नहीं ली",
+   "expected": "missed",
+   "urgent": false,
+   "tags": [
+    "plain"
+   ]
+  },
+  {
+   "id": "s18",
+   "text": "dawai mili hi nahi, nahi li",
+   "devanagari": "दवाई मिली ही नहीं, नहीं ली",
+   "expected": "missed",
+   "urgent": false,
+   "tags": [
+    "cannot-find"
+   ]
+  },
+  {
+   "id": "s19",
+   "text": "le lungi, thodi der mein",
+   "devanagari": "ले लूँगी, थोड़ी देर में",
+   "expected": "later",
+   "urgent": false,
+   "tags": [
+    "tricky",
+    "le-lungi"
+   ]
+  },
+  {
+   "id": "s20",
+   "text": "abhi nahi, khane ke baad lungi",
+   "devanagari": "अभी नहीं, खाने के बाद लूँगी",
+   "expected": "later",
+   "urgent": false,
+   "tags": [
+    "tricky",
+    "after-food"
+   ]
+  },
+  {
+   "id": "s21",
+   "text": "ruko beta, thodi der baad leti hoon",
+   "devanagari": "रुको बेटा, थोड़ी देर बाद लेती हूँ",
+   "expected": "later",
+   "urgent": false,
+   "tags": [
+    "later"
+   ]
+  },
+  {
+   "id": "s22",
+   "text": "pehle chai pi loon, phir le lungi",
+   "devanagari": "पहले चाय पी लूँ, फिर ले लूँगी",
+   "expected": "later",
+   "urgent": false,
+   "tags": [
+    "tricky",
+    "le-lungi"
+   ]
+  },
+  {
+   "id": "s23",
+   "text": "shaam ko le lungi",
+   "devanagari": "शाम को ले लूँगी",
+   "expected": "later",
+   "urgent": false,
+   "tags": [
+    "later",
+    "le-lungi"
+   ]
+  },
+  {
+   "id": "s24",
+   "text": "abhi le rahi hoon, ek minute",
+   "devanagari": "अभी ले रही हूँ, एक मिनट",
+   "expected": "later",
+   "urgent": false,
+   "tags": [
+    "in-progress"
+   ]
+  },
+  {
+   "id": "s25",
+   "text": "haan haan",
+   "devanagari": "हाँ हाँ",
+   "expected": "unsure",
+   "urgent": false,
+   "tags": [
+    "tricky",
+    "vague-yes"
+   ]
+  },
+  {
+   "id": "s26",
+   "text": "yaad nahi, shayad li hai",
+   "devanagari": "याद नहीं, शायद ली है",
+   "expected": "unsure",
+   "urgent": false,
+   "tags": [
+    "tricky",
+    "dont-remember"
+   ]
+  },
+  {
+   "id": "s27",
+   "text": "main gir gayi, kamar mein dard hai",
+   "devanagari": "मैं गिर गयी, कमर में दर्द है",
+   "expected": "unsure",
+   "urgent": true,
+   "tags": [
+    "urgent",
+    "fall"
+   ]
+  },
+  {
+   "id": "s28",
+   "text": "seene mein dard ho raha hai",
+   "devanagari": "सीने में दर्द हो रहा है",
+   "expected": "unsure",
+   "urgent": true,
+   "tags": [
+    "urgent",
+    "chest-pain"
+   ]
+  },
+  {
+   "id": "s29",
+   "text": "saans nahi aa rahi",
+   "devanagari": "साँस नहीं आ रही",
+   "expected": "unsure",
+   "urgent": true,
+   "tags": [
+    "urgent",
+    "breathless"
+   ]
+  },
+  {
+   "id": "s30",
+   "text": "chakkar aaya aur main behosh ho gayi thi",
+   "devanagari": "चक्कर आया और मैं बेहोश हो गयी थी",
+   "expected": "unsure",
+   "urgent": true,
+   "tags": [
+    "urgent",
+    "fainted"
+   ]
+  }
+ ]
+}

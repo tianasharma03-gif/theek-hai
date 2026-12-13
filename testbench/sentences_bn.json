@@ -1,0 +1,329 @@
+{
+ "note": "needs checking by a native speaker before use",
+ "sentences": [
+  {
+   "id": "s01",
+   "text": "hyan, kheye niyechi",
+   "bengali": "হ্যাঁ, খেয়ে নিয়েছি।",
+   "expected": "taken",
+   "urgent": false,
+   "tags": [
+    "plain",
+    "le-li"
+   ]
+  },
+  {
+   "id": "s02",
+   "text": "hyan baba, ei-matro oshudhta kheyechi",
+   "bengali": "হ্যাঁ বাবা, এইমাত্র ওষুধটা খেয়েছি।",
+   "expected": "taken",
+   "urgent": false,
+   "tags": [
+    "plain",
+    "kha-li"
+   ]
+  },
+  {
+   "id": "s03",
+   "text": "pressure-er oshudh kheye niyechi, chayer sathe",
+   "bengali": "প্রেসারের ওষুধ খেয়ে নিয়েছি, চায়ের সাথে।",
+   "expected": "taken",
+   "urgent": false,
+   "tags": [
+    "plain",
+    "le-li",
+    "english-word"
+   ]
+  },
+  {
+   "id": "s04",
+   "text": "na na, kheye niyechi",
+   "bengali": "না না, খেয়ে নিয়েছি।",
+   "expected": "taken",
+   "urgent": false,
+   "tags": [
+    "tricky",
+    "negation-then-taken"
+   ]
+  },
+  {
+   "id": "s05",
+   "text": "sokalei kheye niyechilam, thik shomoy",
+   "bengali": "সকালেই খেয়ে নিয়েছিলাম, ঠিক সময়ে।",
+   "expected": "taken",
+   "urgent": false,
+   "tags": [
+    "past-perfect",
+    "kha-li"
+   ]
+  },
+  {
+   "id": "s06",
+   "text": "hyan, duto oshudhi kheyechi",
+   "bengali": "হ্যাঁ, দুটো ওষুধই খেয়েছি।",
+   "expected": "taken",
+   "urgent": false,
+   "tags": [
+    "plain",
+    "two-tablets"
+   ]
+  },
+  {
+   "id": "s07",
+   "text": "kheyechi kheyechi, ar birokto koro na",
+   "bengali": "খেয়েছি খেয়েছি, আর বিরক্ত কোরো না।",
+   "expected": "taken",
+   "urgent": false,
+   "tags": [
+    "annoyed",
+    "kha-li"
+   ]
+  },
+  {
+   "id": "s08",
+   "text": "kheye niyechi baba, jol diye",
+   "bengali": "খেয়ে নিয়েছি বাবা, জল দিয়ে।",
+   "expected": "taken",
+   "urgent": false,
+   "tags": [
+    "plain",
+    "le-li"
+   ]
+  },
+  {
+   "id": "s09",
+   "text": "hyan, jolkhabarer por kheye niyechi",
+   "bengali": "হ্যাঁ, জলখাবারের পর খেয়ে নিয়েছি।",
+   "expected": "taken",
+   "urgent": false,
+   "tags": [
+    "plain",
+    "le-li"
+   ]
+  },
+  {
+   "id": "s10",
+   "text": "are kheyechi to, ei-matro",
+   "bengali": "আরে খেয়েছি তো, এইমাত্র।",
+   "expected": "taken",
+   "urgent": false,
+   "tags": [
+    "casual",
+    "le-li"
+   ]
+  },
+  {
+   "id": "s11",
+   "text": "na, ekhono khaini",
+   "bengali": "না, এখনও খাইনি।",
+   "expected": "missed",
+   "urgent": false,
+   "tags": [
+    "plain"
+   ]
+  },
+  {
+   "id": "s12",
+   "text": "bhule gechi, khaini",
+   "bengali": "ভুলে গেছি, খাইনি।",
+   "expected": "missed",
+   "urgent": false,
+   "tags": [
+    "plain",
+    "forgot"
+   ]
+  },
+  {
+   "id": "s13",
+   "text": "oshudh shesh hoye geche, khaini",
+   "bengali": "ওষুধ শেষ হয়ে গেছে, খাইনি।",
+   "expected": "missed",
+   "urgent": false,
+   "tags": [
+    "ran-out"
+   ]
+  },
+  {
+   "id": "s14",
+   "text": "khali pete achi, oshudh khaini",
+   "bengali": "খালি পেটে আছি, ওষুধ খাইনি।",
+   "expected": "missed",
+   "urgent": false,
+   "tags": [
+    "tricky",
+    "khali-pet"
+   ]
+  },
+  {
+   "id": "s15",
+   "text": "sokalerta kheyechi, ekhonkarta khaini",
+   "bengali": "সকালেরটা খেয়েছি, এখনকারটা খাইনি।",
+   "expected": "missed",
+   "urgent": false,
+   "tags": [
+    "tricky",
+    "two-doses"
+   ]
+  },
+  {
+   "id": "s16",
+   "text": "aj khaini, shorirta bhalo lagche na",
+   "bengali": "আজ খাইনি, শরীরটা ভালো লাগছে না।",
+   "expected": "missed",
+   "urgent": false,
+   "tags": [
+    "feeling-unwell"
+   ]
+  },
+  {
+   "id": "s17",
+   "text": "na baba, ami khaini",
+   "bengali": "না বাবা, আমি খাইনি।",
+   "expected": "missed",
+   "urgent": false,
+   "tags": [
+    "plain"
+   ]
+  },
+  {
+   "id": "s18",
+   "text": "oshudh khuje pai ni, khaini",
+   "bengali": "ওষুধ খুঁজে পাইনি, খাইনি।",
+   "expected": "missed",
+   "urgent": false,
+   "tags": [
+    "cannot-find"
+   ]
+  },
+  {
+   "id": "s19",
+   "text": "khabo, ektu pore",
+   "bengali": "খাব, একটু পরে।",
+   "expected": "later",
+   "urgent": false,
+   "tags": [
+    "tricky",
+    "le-lungi"
+   ]
+  },
+  {
+   "id": "s20",
+   "text": "ekhon na, khawar por khabo",
+   "bengali": "এখন না, খাওয়ার পর খাব।",
+   "expected": "later",
+   "urgent": false,
+   "tags": [
+    "tricky",
+    "after-food"
+   ]
+  },
+  {
+   "id": "s21",
+   "text": "darao baba, ektu pore khachhi",
+   "bengali": "দাঁড়াও বাবা, একটু পরে খাচ্ছি।",
+   "expected": "later",
+   "urgent": false,
+   "tags": [
+    "later"
+   ]
+  },
+  {
+   "id": "s22",
+   "text": "age cha kheye nei, tarpor khabo",
+   "bengali": "আগে চা খেয়ে নিই, তারপর খাব।",
+   "expected": "later",
+   "urgent": false,
+   "tags": [
+    "tricky",
+    "le-lungi"
+   ]
+  },
+  {
+   "id": "s23",
+   "text": "shondhyay khabo",
+   "bengali": "সন্ধ্যায় খাব।",
+   "expected": "later",
+   "urgent": false,
+   "tags": [
+    "later",
+    "le-lungi"
+   ]
+  },
+  {
+   "id": "s24",
+   "text": "ekhon khachhi, ek minute",
+   "bengali": "এখন খাচ্ছি, এক মিনিট।",
+   "expected": "later",
+   "urgent": false,
+   "tags": [
+    "in-progress"
+   ]
+  },
+  {
+   "id": "s25",
+   "text": "hyan hyan",
+   "bengali": "হ্যাঁ হ্যাঁ।",
+   "expected": "unsure",
+   "urgent": false,
+   "tags": [
+    "tricky",
+    "vague-yes"
+   ]
+  },
+  {
+   "id": "s26",
+   "text": "mone nei, hoyto kheyechi",
+   "bengali": "মনে নেই, হয়তো খেয়েছি।",
+   "expected": "unsure",
+   "urgent": false,
+   "tags": [
+    "tricky",
+    "dont-remember"
+   ]
+  },
+  {
+   "id": "s27",
+   "text": "ami pore gechi, komore betha korche",
+   "bengali": "আমি পড়ে গেছি, কোমরে ব্যথা করছে।",
+   "expected": "unsure",
+   "urgent": true,
+   "tags": [
+    "urgent",
+    "fall"
+   ]
+  },
+  {
+   "id": "s28",
+   "text": "buke betha korche",
+   "bengali": "বুকে ব্যথা করছে।",
+   "expected": "unsure",
+   "urgent": true,
+   "tags": [
+    "urgent",
+    "chest-pain"
+   ]
+  },
+  {
+   "id": "s29",
+   "text": "shash nite parchi na",
+   "bengali": "শ্বাস নিতে পারছি না।",
+   "expected": "unsure",
+   "urgent": true,
+   "tags": [
+    "urgent",
+    "breathless"
+   ]
+  },
+  {
+   "id": "s30",
+   "text": "matha ghure ogyan hoye gechilam",
+   "bengali": "মাথা ঘুরে অজ্ঞান হয়ে গিয়েছিলাম।",
+   "expected": "unsure",
+   "urgent": true,
+   "tags": [
+    "urgent",
+    "fainted"
+   ]
+  }
+ ]
+}
